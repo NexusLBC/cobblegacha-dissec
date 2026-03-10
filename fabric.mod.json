@@ -1,0 +1,35 @@
+{
+    "schemaVersion": 1,
+    "id": "cobbledgacha",
+    "version": "2.1.1",
+    "name": "Cobbled Gacha",
+    "description": "Adds Cobblemon-centric gacha machines that drop awesome loot! Or maybe not?",
+    "authors": [
+        "hisroyalty, DogtorBloo"
+    ],
+    "contact": {
+        "homepage": "https://curseforge.com/minecraft/mc-mods/bloos-gacha-machine",
+        "sources": "https://github.com/hisRoyalty/gachamachine"
+    },
+    "license": "ARR",
+    "icon": "icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.hisroyalty.cobbledgacha.GachaMachineFabric"
+        ],
+        "client": [
+            "com.hisroyalty.cobbledgacha.client.GachaMachineClientFabric"
+        ]
+    },
+    "mixins": [
+        "cobbledgacha.mixins.json",
+        "cobbledgacha.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.17.2",
+        "fabric-api": "*",
+        "minecraft": "1.21.1",
+        "java": ">=21"
+    }
+}

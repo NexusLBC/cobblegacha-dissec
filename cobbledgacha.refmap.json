@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "com/hisroyalty/cobbledgacha/mixin/LootContextTypesAccessor": {
+      "REGISTRY": "field_1178:Lcom/google/common/collect/BiMap;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/hisroyalty/cobbledgacha/mixin/LootContextTypesAccessor": {
+        "REGISTRY": "field_1178:Lcom/google/common/collect/BiMap;"
+      }
+    }
+  }
+}

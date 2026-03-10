@@ -1,0 +1,7 @@
+{
+    "parent": "cobbledgacha:block/gacha_machine",
+    "textures": {
+        "0": "cobbledgacha:block/gacha_machine_7",
+        "particle": "cobbledgacha:block/gacha_machine_7"
+    }
+}

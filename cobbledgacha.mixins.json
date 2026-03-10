@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hisroyalty.cobbledgacha.mixin",
+  "refmap": "cobbledgacha.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LootContextTypesAccessor"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

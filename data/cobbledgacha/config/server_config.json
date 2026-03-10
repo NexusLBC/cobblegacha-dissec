@@ -1,0 +1,10 @@
+{
+  "pickup": false,
+  "special": {
+    "gacha_machine_4": true
+  },
+  "gacha_machine_1": 5,
+  "gacha_machine_2": 20,
+  "gacha_machine_3": 20,
+  "gacha_machine_4": 15
+}
